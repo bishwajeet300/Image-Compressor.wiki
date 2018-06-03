@@ -1,5 +1,3 @@
-# Image Quality Detection & Compression Model
-
 ## Use-Case:
 * Detect blurred images and prompt user of the same.
 * Resize and compress images if they exceed a predefined size limit.
